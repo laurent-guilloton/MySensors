@@ -1,0 +1,9 @@
+{
+    "recommendations": [
+        "pioarduino.pioarduino-ide",
+      //tformio.platformio-ide"
+    ],
+    "unwantedRecommendations": [
+        "ms-vscode.cpptools-extension-pack"
+    ]
+}
